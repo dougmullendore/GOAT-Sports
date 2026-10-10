@@ -1,0 +1,165 @@
+{
+ "started_utc": "2026-12-12T12:00:01+00:00",
+ "commit": "7f6658427a97",
+ "stages": {
+  "schedule": {
+   "ok": true,
+   "result": {
+    "season": 2026,
+    "weeks": 17,
+    "weeks_failed": 0,
+    "games": 942,
+    "from_backup": 0
+   }
+  },
+  "rankings": {
+   "ok": true,
+   "result": {
+    "found": {
+     "cfp": "2026-12-06",
+     "ap": "2026-12-06",
+     "usa": "2026-12-06"
+    },
+    "new": []
+   }
+  },
+  "conferences": {
+   "ok": true,
+   "result": {
+    "teams": 138
+   }
+  },
+  "box scores": {
+   "ok": true,
+   "result": {
+    "fetched": 0,
+    "failed": 0,
+    "finished": 901,
+    "with_box": 901
+   }
+  },
+  "rosters": {
+   "ok": true,
+   "result": {
+    "read": 0,
+    "failed": 0,
+    "teams": 138
+   }
+  },
+  "careers": {
+   "ok": true,
+   "result": {
+    "read": 0,
+    "failed": 0,
+    "kept": 8655,
+    "wanted": 8655,
+    "to_read": 0
+   }
+  },
+  "social links": {
+   "ok": true,
+   "result": {
+    "read": false,
+    "players": 70,
+    "age_days": 6
+   }
+  },
+  "site": {
+   "ok": true,
+   "result": {
+    "poll_date": "2026-12-06",
+    "games_listed": 279,
+    "fbs_teams": 138,
+    "games": 942,
+    "played": 901,
+    "game_pages": 901,
+    "players": 1572,
+    "regulars": 639,
+    "fbs_players": 8655,
+    "fbs_regulars": 3475,
+    "with_odds": 41,
+    "with_channel": 942,
+    "teams_rated": 238
+   }
+  },
+  "NFL schedule": {
+   "ok": true,
+   "result": {
+    "season": 2026,
+    "weeks": 22,
+    "weeks_failed": 0,
+    "games": 272,
+    "from_backup": 0
+   }
+  },
+  "NFL standings": {
+   "ok": true,
+   "result": {
+    "teams": 32
+   }
+  },
+  "NFL box scores": {
+   "ok": true,
+   "result": {
+    "fetched": 1,
+    "failed": 0,
+    "finished": 194,
+    "with_box": 194
+   }
+  },
+  "NFL rosters": {
+   "ok": true,
+   "result": {
+    "read": 0,
+    "failed": 0,
+    "teams": 32
+   }
+  },
+  "NFL careers": {
+   "ok": true,
+   "result": {
+    "read": 0,
+    "failed": 0,
+    "kept": 1707,
+    "wanted": 1707,
+    "to_read": 0
+   }
+  },
+  "NFL social links": {
+   "ok": true,
+   "result": {
+    "read": false,
+    "players": 1198,
+    "age_days": 6
+   }
+  },
+  "NFL power ranking": {
+   "ok": true,
+   "result": {
+    "read": false,
+    "newest": "NFL Power Rankings: Stacking 32 teams for Week 14, plus final stretch X factors",
+    "published": "2026-12-08T14:43:53.000+00:00"
+   }
+  },
+  "NFL site": {
+   "ok": true,
+   "result": {
+    "poll_date": null,
+    "games_listed": 272,
+    "fbs_teams": 32,
+    "games": 272,
+    "played": 194,
+    "game_pages": 194,
+    "players": 1707,
+    "regulars": 788,
+    "fbs_players": 1707,
+    "fbs_regulars": 788,
+    "with_odds": 78,
+    "with_channel": 248,
+    "teams_rated": 32
+   }
+  }
+ },
+ "finished_utc": "2026-12-12T12:00:07+00:00",
+ "ok": true
+}

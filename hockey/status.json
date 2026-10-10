@@ -1,0 +1,106 @@
+{
+ "started_utc": "2026-12-12T11:59:28+00:00",
+ "commit": "7f6658427a97",
+ "stages": {
+  "schedule": {
+   "ok": true,
+   "result": {
+    "season": 2026,
+    "weeks": 42,
+    "weeks_failed": 0,
+    "games": 1344,
+    "from_backup": 0,
+    "final": 513
+   }
+  },
+  "standings": {
+   "ok": true,
+   "result": {
+    "teams": 32,
+    "first": "CAR"
+   }
+  },
+  "box scores": {
+   "ok": true,
+   "result": {
+    "asked": 15,
+    "read": 15,
+    "failed": [],
+    "failed_count": 0,
+    "stored": 513
+   }
+  },
+  "people": {
+   "ok": true,
+   "result": {
+    "rosters_read": 0,
+    "looked_up": 0,
+    "players": 959,
+    "played": 905,
+    "without_details": 0
+   }
+  },
+  "careers": {
+   "ok": true,
+   "result": {
+    "asked": 0,
+    "failed": 0,
+    "have": 905,
+    "played": 905
+   }
+  },
+  "social links": {
+   "ok": true,
+   "result": {
+    "read": false,
+    "players": 1081,
+    "age_days": 6
+   }
+  },
+  "power ranking": {
+   "ok": true,
+   "result": {
+    "read": false,
+    "newest": "NHL Power Rankings: 32 teams, 32 categories in which each leads",
+    "published": "2026-12-11T10:58:42.000+00:00"
+   }
+  },
+  "lines": {
+   "ok": true,
+   "result": {
+    "asked": 0,
+    "read": 0,
+    "empty": 0,
+    "failed": 0,
+    "stored": 513
+   }
+  },
+  "betting lines": {
+   "ok": true,
+   "result": {
+    "days_read": 7,
+    "lines": 13,
+    "goalies": 53
+   }
+  },
+  "site": {
+   "ok": true,
+   "result": {
+    "games": 1344,
+    "played": 513,
+    "game_pages": 513,
+    "teams": 32,
+    "players": 905,
+    "regulars": 645,
+    "with_odds": 831,
+    "xg_scale": 0.9972,
+    "with_play_by_play": 513,
+    "with_channel": 831,
+    "teams_with_lines": 32,
+    "missing_box": []
+   }
+  }
+ },
+ "finished_utc": "2026-12-12T11:59:33+00:00",
+ "ok": true
+}

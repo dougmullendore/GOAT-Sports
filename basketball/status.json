@@ -1,0 +1,165 @@
+{
+ "started_utc": "2026-12-12T12:00:07+00:00",
+ "commit": "7f6658427a97",
+ "stages": {
+  "College schedule": {
+   "ok": true,
+   "result": {
+    "season": 2027,
+    "days": 10,
+    "days_failed": 0,
+    "games": 6076,
+    "from_backup": 0,
+    "showing_last_season": false
+   }
+  },
+  "College rankings": {
+   "ok": true,
+   "result": {
+    "found": {
+     "ap": "2026-12-07",
+     "usa": "2026-12-07"
+    },
+    "new": []
+   }
+  },
+  "College standings": {
+   "ok": true,
+   "result": {
+    "teams": 365,
+    "from_last_season": false
+   }
+  },
+  "College box scores": {
+   "ok": true,
+   "result": {
+    "fetched": 36,
+    "failed": 0,
+    "finished": 2158,
+    "with_box": 2157,
+    "to_read": 0
+   }
+  },
+  "College rosters": {
+   "ok": true,
+   "result": {
+    "read": 0,
+    "failed": 1,
+    "teams": 365
+   }
+  },
+  "College careers": {
+   "ok": true,
+   "result": {
+    "read": 0,
+    "failed": 0,
+    "kept": 5235,
+    "wanted": 5235,
+    "to_read": 0
+   }
+  },
+  "College social links": {
+   "ok": true,
+   "result": {
+    "read": false,
+    "players": 0
+   }
+  },
+  "College site": {
+   "ok": true,
+   "result": {
+    "poll_date": "2026-12-07",
+    "games_listed": 710,
+    "teams": 365,
+    "games": 6076,
+    "played": 2158,
+    "game_pages": 2158,
+    "players": 5235,
+    "regulars": 3033,
+    "with_odds": 3913,
+    "with_channel": 4206,
+    "teams_rated": 750
+   }
+  },
+  "NBA schedule": {
+   "ok": true,
+   "result": {
+    "season": 2027,
+    "days": 10,
+    "days_failed": 0,
+    "games": 1298,
+    "from_backup": 0,
+    "showing_last_season": false
+   }
+  },
+  "NBA standings": {
+   "ok": true,
+   "result": {
+    "teams": 30,
+    "from_last_season": false
+   }
+  },
+  "NBA box scores": {
+   "ok": true,
+   "result": {
+    "fetched": 14,
+    "failed": 0,
+    "finished": 356,
+    "with_box": 356,
+    "to_read": 0
+   }
+  },
+  "NBA rosters": {
+   "ok": true,
+   "result": {
+    "read": 0,
+    "failed": 0,
+    "teams": 30
+   }
+  },
+  "NBA careers": {
+   "ok": true,
+   "result": {
+    "read": 0,
+    "failed": 0,
+    "kept": 492,
+    "wanted": 492,
+    "to_read": 0
+   }
+  },
+  "NBA social links": {
+   "ok": true,
+   "result": {
+    "read": false,
+    "players": 1242,
+    "age_days": 6
+   }
+  },
+  "NBA power ranking": {
+   "ok": true,
+   "result": {
+    "read": false,
+    "newest": "NBA Power Rankings: Where all 30 teams rank this week",
+    "published": "2026-12-09T12:07:27.000+00:00"
+   }
+  },
+  "NBA site": {
+   "ok": true,
+   "result": {
+    "poll_date": null,
+    "games_listed": 1231,
+    "teams": 30,
+    "games": 1231,
+    "played": 356,
+    "game_pages": 422,
+    "players": 492,
+    "regulars": 280,
+    "with_odds": 875,
+    "with_channel": 1068,
+    "teams_rated": 30
+   }
+  }
+ },
+ "finished_utc": "2026-12-12T12:00:18+00:00",
+ "ok": true
+}

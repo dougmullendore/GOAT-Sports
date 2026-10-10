@@ -1,0 +1,85 @@
+{
+ "started_utc": "2026-12-12T12:00:18+00:00",
+ "commit": "7f6658427a97",
+ "stages": {
+  "MLB schedule": {
+   "ok": true,
+   "result": {
+    "season": 2027,
+    "days": 0,
+    "days_failed": 0,
+    "games": 2431,
+    "from_backup": 0
+   }
+  },
+  "MLB standings": {
+   "ok": true,
+   "result": {
+    "teams": 30,
+    "from_last_season": true
+   }
+  },
+  "MLB box scores": {
+   "ok": true,
+   "result": {
+    "fetched": 0,
+    "failed": 0,
+    "finished": 0,
+    "with_box": 0,
+    "to_read": 0
+   }
+  },
+  "MLB rosters": {
+   "ok": true,
+   "result": {
+    "read": 0,
+    "failed": 0,
+    "teams": 30
+   }
+  },
+  "MLB careers": {
+   "ok": true,
+   "result": {
+    "read": 0,
+    "failed": 0,
+    "kept": 0,
+    "wanted": 0,
+    "to_read": 0
+   }
+  },
+  "MLB social links": {
+   "ok": true,
+   "result": {
+    "read": false,
+    "players": 2574,
+    "age_days": 6
+   }
+  },
+  "MLB power ranking": {
+   "ok": true,
+   "result": {
+    "read": false,
+    "newest": "MLB Power Rankings Week 26: Where teams stand entering playoffs",
+    "published": "2026-09-24T11:38:30.000+00:00"
+   }
+  },
+  "MLB site": {
+   "ok": true,
+   "result": {
+    "poll_date": null,
+    "games_listed": 2430,
+    "teams": 30,
+    "games": 2430,
+    "played": 0,
+    "game_pages": 0,
+    "players": 0,
+    "regulars": 0,
+    "with_odds": 2430,
+    "with_channel": 2430,
+    "teams_rated": 30
+   }
+  }
+ },
+ "finished_utc": "2026-12-12T12:00:18+00:00",
+ "ok": true
+}
