@@ -1,0 +1,164 @@
+{
+ "started_utc": "2027-01-02T17:06:31+00:00",
+ "commit": "7f6658427a97",
+ "stages": {
+  "College schedule": {
+   "ok": true,
+   "result": {
+    "season": 2027,
+    "days": 10,
+    "days_failed": 0,
+    "games": 6079,
+    "from_backup": 0,
+    "showing_last_season": false
+   }
+  },
+  "College rankings": {
+   "ok": true,
+   "result": {
+    "found": {
+     "usa": "2026-12-28"
+    },
+    "new": []
+   }
+  },
+  "College standings": {
+   "ok": true,
+   "result": {
+    "teams": 365,
+    "from_last_season": false
+   }
+  },
+  "College box scores": {
+   "ok": true,
+   "result": {
+    "fetched": 68,
+    "failed": 0,
+    "finished": 2983,
+    "with_box": 2982,
+    "to_read": 0
+   }
+  },
+  "College rosters": {
+   "ok": true,
+   "result": {
+    "read": 0,
+    "failed": 0,
+    "teams": 365
+   }
+  },
+  "College careers": {
+   "ok": true,
+   "result": {
+    "read": 0,
+    "failed": 0,
+    "kept": 5363,
+    "wanted": 5363,
+    "to_read": 0
+   }
+  },
+  "College social links": {
+   "ok": true,
+   "result": {
+    "read": false,
+    "players": 0
+   }
+  },
+  "College site": {
+   "ok": true,
+   "result": {
+    "poll_date": "2026-12-21",
+    "games_listed": 701,
+    "teams": 365,
+    "games": 6079,
+    "played": 2983,
+    "game_pages": 2991,
+    "players": 5363,
+    "regulars": 3090,
+    "with_odds": 3089,
+    "with_channel": 4379,
+    "teams_rated": 750
+   }
+  },
+  "NBA schedule": {
+   "ok": true,
+   "result": {
+    "season": 2027,
+    "days": 10,
+    "days_failed": 0,
+    "games": 1298,
+    "from_backup": 0,
+    "showing_last_season": false
+   }
+  },
+  "NBA standings": {
+   "ok": true,
+   "result": {
+    "teams": 30,
+    "from_last_season": false
+   }
+  },
+  "NBA box scores": {
+   "ok": true,
+   "result": {
+    "fetched": 15,
+    "failed": 0,
+    "finished": 512,
+    "with_box": 512,
+    "to_read": 0
+   }
+  },
+  "NBA rosters": {
+   "ok": true,
+   "result": {
+    "read": 0,
+    "failed": 0,
+    "teams": 30
+   }
+  },
+  "NBA careers": {
+   "ok": true,
+   "result": {
+    "read": 0,
+    "failed": 0,
+    "kept": 509,
+    "wanted": 509,
+    "to_read": 0
+   }
+  },
+  "NBA social links": {
+   "ok": true,
+   "result": {
+    "read": false,
+    "players": 1242,
+    "age_days": 6
+   }
+  },
+  "NBA power ranking": {
+   "ok": true,
+   "result": {
+    "read": false,
+    "newest": "NBA Power Rankings: Where all 30 teams stand entering 2027, with Spurs at No. 1",
+    "published": "2026-12-30T13:55:08.000+00:00"
+   }
+  },
+  "NBA site": {
+   "ok": true,
+   "result": {
+    "poll_date": null,
+    "games_listed": 1231,
+    "teams": 30,
+    "games": 1231,
+    "played": 512,
+    "game_pages": 578,
+    "players": 509,
+    "regulars": 293,
+    "with_odds": 719,
+    "with_channel": 1068,
+    "teams_rated": 30
+   }
+  }
+ },
+ "finished_utc": "2027-01-02T17:06:46+00:00",
+ "ok": true
+}
