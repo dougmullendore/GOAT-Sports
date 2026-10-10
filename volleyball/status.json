@@ -1,0 +1,157 @@
+{
+ "started_utc": "2026-12-26T11:16:53+00:00",
+ "commit": "7f6658427a97",
+ "stages": {
+  "poll": {
+   "ok": true,
+   "result": {
+    "checked": false,
+    "newest": "2026-12-20"
+   }
+  },
+  "scoreboard": {
+   "ok": true,
+   "result": {
+    "season": 2026,
+    "days": 132,
+    "days_failed": 0,
+    "matches": 5057,
+    "from_backup": 0
+   }
+  },
+  "watch": {
+   "ok": true,
+   "result": {
+    "matches_soon": 0,
+    "with_channel": 0,
+    "with_live_score": 0,
+    "listings": 0,
+    "failed": []
+   }
+  },
+  "boxes": {
+   "ok": true,
+   "result": {
+    "fetched": 0,
+    "failed": 0,
+    "finished": 5054,
+    "with_box": 5054
+   }
+  },
+  "photos": {
+   "ok": true,
+   "result": {
+    "pages_read": 0,
+    "players": 5660,
+    "with_photo": 5588,
+    "found_page_for": [],
+    "no_page": [],
+    "no_page_count": 0,
+    "waiting": 0,
+    "failed": []
+   }
+  },
+  "careers": {
+   "ok": true,
+   "result": {
+    "read": 0,
+    "failed": 0,
+    "seasons_done": [
+     "2022",
+     "2023",
+     "2024",
+     "2025"
+    ],
+    "seasons_wanted": 4
+   }
+  },
+  "pro data": {
+   "ok": true,
+   "result": {
+    "downloaded": 8,
+    "failed": []
+   }
+  },
+  "pro schedules": {
+   "ok": true,
+   "result": {
+    "lovb": {
+     "season": 2027,
+     "games": 111,
+     "live": 0
+    },
+    "mlv": {
+     "season": 2027,
+     "games": 156,
+     "live": 0
+    }
+   }
+  },
+  "pro box scores now": {
+   "ok": true,
+   "result": {
+    "lovb": {
+     "matches": 0
+    },
+    "mlv": {
+     "matches": 0
+    }
+   }
+  },
+  "pro photos": {
+   "ok": true,
+   "result": {
+    "lovb": "up to date",
+    "mlv": "up to date"
+   }
+  },
+  "site": {
+   "ok": true,
+   "result": {
+    "poll_through": "2026-12-20",
+    "matches_listed": 635,
+    "teams_matched": 25,
+    "unmatched": [],
+    "with_channel": 0,
+    "players": 404,
+    "regulars": 266,
+    "d1_teams": 348,
+    "d1_matches": 5057,
+    "d1_players": 5660,
+    "d1_regulars": 3864,
+    "with_odds": 0,
+    "teams_rated": 369,
+    "match_pages": 5054
+   }
+  },
+  "pro leagues": {
+   "ok": true,
+   "result": {
+    "lovb": {
+     "season": 2027,
+     "matches": 111,
+     "played": 7,
+     "teams": 12,
+     "players": 0,
+     "box_scores": 0
+    },
+    "mlv": {
+     "season": 2026,
+     "matches": 115,
+     "played": 115,
+     "teams": 8,
+     "players": 144,
+     "box_scores": 115
+    }
+   }
+  },
+  "every ranked team found": {
+   "ok": true,
+   "result": {
+    "teams_matched": 25
+   }
+  }
+ },
+ "finished_utc": "2026-12-26T11:17:22+00:00",
+ "ok": true
+}
