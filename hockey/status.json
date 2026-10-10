@@ -1,0 +1,52 @@
+{
+ "started_utc": "2026-12-19T18:04:56+00:00",
+ "commit": "7f6658427a97",
+ "stages": {
+  "scores now": {
+   "ok": true,
+   "result": {
+    "season": 2026,
+    "weeks": 1,
+    "weeks_failed": 0,
+    "games": 1344,
+    "from_backup": 0,
+    "final": 566
+   }
+  },
+  "box scores now": {
+   "ok": true,
+   "result": {
+    "asked": 1,
+    "read": 1,
+    "failed": [],
+    "failed_count": 0
+   }
+  },
+  "standings": {
+   "ok": true,
+   "result": {
+    "teams": 32,
+    "first": "CAR"
+   }
+  },
+  "site": {
+   "ok": true,
+   "result": {
+    "games": 1344,
+    "played": 566,
+    "game_pages": 567,
+    "teams": 32,
+    "players": 912,
+    "regulars": 645,
+    "with_odds": 778,
+    "xg_scale": 0.9965,
+    "with_play_by_play": 567,
+    "with_channel": 778,
+    "teams_with_lines": 32,
+    "missing_box": []
+   }
+  }
+ },
+ "finished_utc": "2026-12-19T18:04:57+00:00",
+ "ok": true
+}

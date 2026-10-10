@@ -1,0 +1,61 @@
+{
+ "started_utc": "2026-12-19T18:05:01+00:00",
+ "commit": "7f6658427a97",
+ "stages": {
+  "College scores now": {
+   "ok": true,
+   "result": {
+    "season": 2027,
+    "days": 1,
+    "days_failed": 0,
+    "games": 6076,
+    "from_backup": 0,
+    "showing_last_season": false
+   }
+  },
+  "College box scores now": {
+   "ok": true,
+   "result": {
+    "fetched": 11,
+    "failed": 0,
+    "finished": 2469,
+    "with_box": 2468,
+    "to_read": 0
+   }
+  },
+  "College site": {
+   "ok": true,
+   "result": {
+    "poll_date": "2026-12-14",
+    "games_listed": 706,
+    "teams": 365,
+    "games": 6076,
+    "played": 2469,
+    "game_pages": 2480,
+    "players": 5296,
+    "regulars": 3054,
+    "with_odds": 3602,
+    "with_channel": 4241,
+    "teams_rated": 750
+   }
+  },
+  "NBA site": {
+   "ok": true,
+   "result": {
+    "poll_date": null,
+    "games_listed": 1231,
+    "teams": 30,
+    "games": 1231,
+    "played": 411,
+    "game_pages": 477,
+    "players": 499,
+    "regulars": 284,
+    "with_odds": 820,
+    "with_channel": 1083,
+    "teams_rated": 30
+   }
+  }
+ },
+ "finished_utc": "2026-12-19T18:05:06+00:00",
+ "ok": true
+}

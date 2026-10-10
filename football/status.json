@@ -1,0 +1,63 @@
+{
+ "started_utc": "2026-12-19T18:04:58+00:00",
+ "commit": "7f6658427a97",
+ "stages": {
+  "scores now": {
+   "ok": true,
+   "result": {
+    "season": 2026,
+    "weeks": 1,
+    "weeks_failed": 0,
+    "games": 943,
+    "from_backup": 0
+   }
+  },
+  "box scores now": {
+   "ok": true,
+   "result": {
+    "fetched": 1,
+    "failed": 0,
+    "finished": 908,
+    "with_box": 908
+   }
+  },
+  "site": {
+   "ok": true,
+   "result": {
+    "poll_date": "2026-12-06",
+    "games_listed": 280,
+    "fbs_teams": 138,
+    "games": 943,
+    "played": 908,
+    "game_pages": 909,
+    "players": 1574,
+    "regulars": 640,
+    "fbs_players": 8675,
+    "fbs_regulars": 3480,
+    "with_odds": 35,
+    "with_channel": 943,
+    "teams_rated": 238
+   }
+  },
+  "NFL site": {
+   "ok": true,
+   "result": {
+    "poll_date": null,
+    "games_listed": 272,
+    "fbs_teams": 32,
+    "games": 272,
+    "played": 209,
+    "game_pages": 209,
+    "players": 1732,
+    "regulars": 768,
+    "fbs_players": 1732,
+    "fbs_regulars": 768,
+    "with_odds": 63,
+    "with_channel": 252,
+    "teams_rated": 32
+   }
+  }
+ },
+ "finished_utc": "2026-12-19T18:05:01+00:00",
+ "ok": true
+}
